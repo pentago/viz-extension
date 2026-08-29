@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 14px/1.4 -apple-system, sans-serif; margin: 0; padding: 12px; width: 320px; }
+  h3 { margin: 0 0 8px; font-size: 14px; }
+  #pattern-input { flex: 1; padding: 4px; font: 14px monospace; box-sizing: border-box; }
+  button { cursor: pointer; padding: 4px 10px; }
+  .row { display: flex; gap: 6px; margin-bottom: 12px; }
+  .exclusion-item { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; font: 13px monospace; }
+  .exclusion-item button { padding: 1px 8px; font-size: 12px; }
+  #exclusion-list { max-height: 240px; overflow-y: auto; }
+  .hint { color: #666; font-size: 12px; margin-top: 8px; }
+  .hint code { background: #f0f0f0; padding: 0 3px; border-radius: 2px; }
+  .sync-note { color: #888; font-size: 11px; margin-top: 10px; border-top: 1px solid #eee; padding-top: 8px; }
+</style>
+</head>
+<body>
+  <h3>Exclusion pattern</h3>
+  <div class="row">
+    <input id="pattern-input" type="text" />
+    <button type="button" id="add-btn">Add</button>
+  </div>
+  <h3>Excluded URLs</h3>
+  <div id="exclusion-list"></div>
+  <div class="hint">Use <code>*</code> as wildcard. Example: <code>*mail.google.com*</code></div>
+  <div class="sync-note">Settings sync via your Chrome account (chrome.storage.sync).</div>
+  <script src="popup.js"></script>
+</body>
+</html>

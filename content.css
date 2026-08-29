@@ -1,0 +1,44 @@
+#viz-search-box {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 2147483647;
+  background: #1a1a1a;
+  color: #f0f0f0;
+  font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding: 4px 8px;
+  border-top-right-radius: 4px;
+  min-width: 220px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+#viz-search-prompt { color: #ffb86c; font-weight: 600; }
+#viz-search-text { flex: 1; white-space: pre; }
+#viz-search-count { color: #888; font-size: 12px; }
+
+.viz-highlight {
+  background: #fff352;
+  color: #000;
+  border-radius: 2px;
+}
+.viz-highlight-current {
+  background: #ff9636;
+  color: #000;
+}
+
+#viz-status {
+  position: fixed;
+  bottom: 8px;
+  right: 8px;
+  z-index: 2147483647;
+  background: #1a1a1a;
+  color: #f0f0f0;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding: 4px 8px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+}
+#viz-status.viz-show { opacity: 1; }
